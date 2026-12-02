@@ -4,6 +4,6 @@ DeskWrap brings the apps running on your other Macs to the Mac in front of you â
 
 - Website: https://deskwrap.rivonlabs.com/en/
 
-DeskWrap is launching soon. It runs on Macs with Apple silicon and macOS 15 or later (the Mac that runs the apps needs macOS 15.2 or later).
+DeskWrap is launching soon. It runs on Macs with Apple silicon and macOS 15.2 or later, both the Mac you sit at and the Mac that runs the apps.
 
 Â© 2026 Rivon Labs
