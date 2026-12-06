@@ -4,6 +4,8 @@ DeskWrap brings the apps running on your other Macs to the Mac in front of you �
 
 - Website: https://deskwrap.rivonlabs.com/en/
 
-DeskWrap is launching soon. It runs on Macs with Apple silicon and macOS 15.2 or later, both the Mac you sit at and the Mac that runs the apps.
+DeskWrap 1.0 is out — free for 10 days on each Mac. Download: https://deskwrap.rivonlabs.com/en/download/
+
+It runs on Macs with Apple silicon and macOS 15.2 or later, both the Mac you sit at and the Mac that runs the apps.
 
 © 2026 Rivon Labs
