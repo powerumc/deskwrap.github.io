@@ -1,0 +1,1 @@
+(function(){"use strict";Array.prototype.forEach.call(document.querySelectorAll("a[data-lang]"),function(e){e.addEventListener("click",function(){try{localStorage.setItem("dw-lang",e.dataset.lang)}catch{}})})})()
